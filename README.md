@@ -1,87 +1,195 @@
 # Automated AI Model Governance Intelligence
 
-> **Continuous Telemetry, Drift & Fairness Intelligence, Policy-as-Code Enforcement, Custom Evaluation Sandbox, and Immutable Audit Assurance for Enterprise ML & Agentic AI.**
+**Enterprise AI Governance · Model Risk Intelligence · Drift & Fairness Monitoring · Policy-as-Code · Explainable AI Assurance**
+
+An interactive, enterprise-grade AI governance intelligence platform designed to monitor machine learning models and autonomous AI agents, detect performance degradation, evaluate fairness, enforce governance policies, and maintain transparent audit trails through a unified intelligence dashboard.
 
 ![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=020617)
 ![Vite](https://img.shields.io/badge/Vite-6.0.3-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.16-06B6D4?logo=tailwindcss&logoColor=white)
-![Lucide Icons](https://img.shields.io/badge/Icons-Lucide_React-F59E0B)
+![Lucide](https://img.shields.io/badge/Icons-Lucide_React-F59E0B)
+![Architecture](https://img.shields.io/badge/Architecture-Client--Side-8B5CF6)
 ![Status](https://img.shields.io/badge/Status-Interactive_Prototype-10B981)
-
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Core Capabilities](#core-capabilities)
-- [Dashboard Modules & Workflows](#dashboard-modules--workflows)
-- [Custom Evaluation Sandbox (Self-Testing)](#custom-evaluation-sandbox-self-testing)
-- [Governance Frameworks & Policy Alignment](#governance-frameworks--policy-alignment)
-- [Project Structure](#project-structure)
-- [Getting Started Locally](#getting-started-locally)
-- [Current Scope & Roadmap](#current-scope--roadmap)
-- [Author](#author)
 
 ---
 
 ## Overview
 
-Modern AI systems span traditional tabular/graph/time-series ML models as well as LLM-powered copilots and autonomous agents. Relying on static checklists or disconnected monitoring alerts creates blind spots around **data/concept drift**, **subgroup fairness disparities**, **ungrounded agent outputs**, **PII leakage**, and **audit readiness**.
+As organizations increasingly deploy machine learning models, large language models, and autonomous AI agents, maintaining transparency, reliability, fairness, and regulatory accountability becomes essential.
 
-**Automated AI Model Governance Intelligence** provides a unified command center that brings together:
-1. **Live Fleet Health & Risk Scoring** across ML models and autonomous agents.
-2. **Real-Time Threshold Simulation & Drift/Fairness Telemetry** with instant gate recalculation.
-3. **Policy-as-Code Release Gates** with toggleable compliance rules and audit logging.
-4. **A Custom Evaluation Sandbox** so users can register custom models, upload `.csv` prediction/score datasets for browser-side PSI & parity computation, and test prompts/responses against PII & grounding guardrails.
-5. **Immutable Audit Trails & Exportable Compliance Packs** in JSON and CSV formats.
+**Automated AI Model Governance Intelligence** addresses these challenges through a unified governance workspace that transforms model monitoring and compliance workflows into actionable intelligence.
 
----
+The platform brings together:
+
+- **AI Model & Agent Governance:** Centralized inventory, health monitoring, risk classification, and asset management.
+- **Continuous Telemetry Intelligence:** Simulated monitoring of feature drift, fairness disparities, and ungrounded AI outputs.
+- **Automated Risk Assessment:** Dynamic health scoring, threshold evaluation, and governance gate classification.
+- **Policy-as-Code Enforcement:** Configurable governance policies with automated compliance evaluation.
+- **Custom Model Evaluation:** Self-service model registration, CSV-based statistical testing, and LLM guardrail evaluation.
+- **Explainable Governance:** Root-cause insights, model lineage, policy assessments, and human oversight workflows.
+- **Immutable-Style Audit Intelligence:** Chronological governance records, ledger hashes, and downloadable compliance reports.
+
+The result is a centralized environment for understanding, evaluating, and governing AI systems throughout their operational lifecycle.
 
 ## Core Capabilities
 
-* **Unified Model & Agent Inventory:** Tracks model/agent IDs, architecture types (`Tabular ML`, `Agentic LLM`, `Graph Neural Net`, `Multimodal LLM`, `Time-Series Transformer`), domains, owners, EU AI Act risk tiers, health indices, and evaluation timestamps.
-* **Automated Fleet Scans:** Triggers simulated full-fleet governance sweeps that refresh health scores and drift metrics while appending verifiable entries to the audit ledger.
-* **Interactive Root-Cause & Lineage Inspector:** Slide-over drawer surfacing automated root-cause narratives, training/RAG/stream lineage, framework policy pass/breach checklists, and human-in-the-loop actions (**Trigger Retrain / Rollback** and **Approve / Override Gate**).
-* **Dynamic Policy Sensitivity Tuning:** Real-time sliders for **Max Feature Drift (PSI)**, **Max Fairness Parity Gap**, and **Max LLM Ungrounded Rate (%)** that immediately re-evaluate fleet compliance status.
-* **Self-Service Custom Evaluation Sandbox:** Supports custom model registration, `.csv` statistical evaluation, and live LLM guardrail/PII probing with zero backend required.
-* **Audit-Ready Evidence Exports:** One-click **JSON Pack** and **CSV Report** exports capturing thresholds, KPI summaries, model evaluations, policies, and ledger hashes.
+### 1. Unified AI Model & Agent Inventory
+- Centralized registry for machine learning models and autonomous agents.
+- Support for Tabular ML, Agentic LLMs, Graph Neural Networks, Multimodal LLMs, and Time-Series Transformers.
+- Model ownership, business domain, architecture, and evaluation tracking.
+- EU AI Act-inspired risk-tier classification.
+- Individual health scores and governance status.
+- Searchable and filterable model registry.
+
+### 2. Continuous Monitoring & Risk Intelligence
+- Simulated automated fleet-wide governance scans.
+- Population Stability Index (PSI)-based feature drift monitoring.
+- Fairness parity gap evaluation.
+- LLM hallucination and ungrounded-output monitoring.
+- Dynamic model health score recalculation.
+- Automated identification of governance violations.
+- Historical telemetry and rolling performance trends.
+
+### 3. Drift & Fairness Intelligence
+- Interactive drift and fairness threshold configuration.
+- Real-time compliance recalculation when thresholds change.
+- Five-bin Population Stability Index computation.
+- Subgroup demographic parity analysis.
+- Positive prediction rate comparisons.
+- Classification accuracy evaluation.
+- Visual monitoring of drift and grounding trajectories.
+
+### 4. Policy-as-Code & Compliance Enforcement
+- Configurable governance policy rules.
+- Enable/disable policy controls.
+- Automated policy evaluation against registered models.
+- Compliant, Review Required, and Gate Blocked classifications.
+- Human-in-the-loop approval and override workflows.
+- Audit events for policy configuration changes.
+
+### 5. Explainable AI Governance
+- Interactive model inspection drawer.
+- Automated root-cause narratives.
+- Training, retrieval-augmented generation (RAG), and data-stream lineage.
+- Framework-aligned governance checklists.
+- Policy violation explanations.
+- Retraining and rollback action simulations.
+- Approval and override controls for governance decisions.
+
+### 6. Audit Intelligence & Compliance Reporting
+- Chronological governance event ledger.
+- SHA-style ledger hash generation.
+- Model evaluation and policy enforcement records.
+- Audit event tracking for administrative actions.
+- Exportable JSON compliance evidence packs.
+- Downloadable CSV governance reports.
+- Consolidated threshold, KPI, and model evaluation summaries.
 
 ---
 
 ## Dashboard Modules & Workflows
 
-| Module / Tab | Primary Purpose | Key Interactive Controls |
-| :--- | :--- | :--- |
-| **Governance Overview** | High-level executive KPIs and searchable/filterable asset registry | Search bar, `All` / `Needs Attention` / `Compliant` filters, row-click Slide-Over Inspector |
-| **Custom Evaluation Sandbox** | User self-testing for custom models, CSV datasets, and LLM prompts/outputs | Custom Model form, `.CSV` uploader + sample loader, LLM Guardrail & PII probe |
-| **Drift & Bias Intelligence** | Threshold tuning and 7-day rolling drift/grounding trajectory | PSI slider (`0.05–0.35`), Fairness Gap slider (`0.02–0.15`), Hallucination slider (`0.5%–6.0%`) |
-| **Policy & Compliance Gates** | Declarative Policy-as-Code rules and enforcement modes | Rule enable/disable toggles with automatic audit trail recording |
-| **Audit Trails & Reports** | Chronological governance event ledger with SHA-style ledger hashes | `Export JSON Pack` and `Export CSV Report` buttons |
+| Module | Purpose | Key Capabilities |
+|---|---|---|
+| Governance Overview | Enterprise-wide AI governance monitoring | Executive KPIs, model registry, risk filters, asset inspection |
+| Custom Evaluation Sandbox | Evaluate user-registered AI models | Model registration, CSV uploads, statistical evaluation |
+| Drift & Bias Intelligence | Monitor model reliability and fairness | PSI, parity gaps, hallucination thresholds, telemetry |
+| Policy & Compliance Gates | Configure and enforce governance rules | Policy toggles, automated evaluation, gate management |
+| Audit Trails & Reports | Maintain governance evidence | Event ledger, hashes, JSON and CSV exports |
 
----
+## Custom Evaluation Sandbox
 
-## Custom Evaluation Sandbox (Self-Testing)
+The self-service evaluation environment enables users to test custom models and AI outputs directly within the browser.
 
-The **Custom Evaluation Sandbox** tab (`Test Your Model`) lets users test their own scenarios directly in the browser:
+### Model Registration & Evaluation
+Users can register their own models or agents by providing:
 
-### 1. Register & Evaluate Custom Model
-* Enter a custom model or agent name, architecture type, domain, and EU AI Act risk tier.
-* Provide **Drift PSI**, **Fairness Gap**, and optional **Hallucination %**.
-* The engine computes a health score, checks active thresholds, assigns a gate status (`Compliant`, `Review Required`, or `Gate Blocked`), adds the asset to the **Governance Registry**, and records an audit event.
+- Model or agent name.
+- Architecture type.
+- Business domain.
+- EU AI Act-inspired risk tier.
+- Feature drift PSI.
+- Fairness parity gap.
+- Optional hallucination percentage.
 
-### 2. CSV Prediction & Drift Analyzer
-* Upload a `.csv` file (or load the built-in `sample-data/model_eval_sample.csv`) containing `baseline_score` and `current_score` columns, plus optional `group` (or `segment`/`gender`), `actual` (or `label`/`y_true`), and `predicted` (or `y_pred`) columns.
-* Computes **5-bin Population Stability Index (PSI)**, **subgroup demographic parity gap**, **subgroup positive prediction rates**, and **classification accuracy** client-side, with one-click push to the registry.
+The evaluation engine calculates a health score, evaluates active governance thresholds, assigns a gate status, registers the model, and generates an audit event.
 
-### 3. Interactive LLM Guardrail, PII Leakage & Grounding Probe
-* Supply a **Grounding Reference Policy**, **User Prompt Input**, and **Candidate Model Output**.
-* Checks for PII patterns (SSNs, emails, phone numbers), token overlap against reference policy context, and policy-override phrasing, logging the result to the audit trail.
+### CSV-Based Statistical Evaluation
+
+Upload custom `.csv` prediction datasets or use the included sample dataset.
+
+**Supported input columns:**
+
+| Column | Purpose |
+|---|---|
+| `baseline_score` | Reference prediction or score distribution |
+| `current_score` | Current prediction or score distribution |
+| `group` | Subgroup identifier |
+| `segment` / `gender` | Alternative subgroup identifiers |
+| `actual` / `label` / `y_true` | Ground-truth labels |
+| `predicted` / `y_pred` | Model predictions |
+
+**Automated evaluation includes:**
+
+- Five-bin Population Stability Index (PSI).
+- Subgroup demographic parity gap.
+- Subgroup positive prediction rates.
+- Classification accuracy.
+- Governance status evaluation.
+- One-click integration with the model registry.
+
+All statistical computations are performed client-side.
+
+### LLM Guardrail & PII Evaluation
+
+Test candidate AI responses against custom reference policies and prompts.
+
+The evaluation engine checks:
+
+- Email address patterns.
+- Phone number patterns.
+- SSN-like identifier patterns.
+- Reference-context token overlap.
+- Potentially ungrounded responses.
+- Policy override and instruction-manipulation phrasing.
+
+Evaluation outcomes are recorded in the governance audit trail.
 
 ---
 
 ## Governance Frameworks & Policy Alignment
 
-The sample policies, gate expressions, and inspector checklists in this dashboard reference concepts from established AI governance and risk management standards—such as **NIST AI RMF**, **ISO/IEC 42001**, and the **EU AI Act**—for demonstration and workflow modeling purposes. They do **not** constitute legal advice or formal regulatory certification.
+The platform incorporates governance concepts inspired by established international standards and regulatory frameworks.
+
+| Framework | Governance Focus |
+|---|---|
+| NIST AI Risk Management Framework | AI risk identification, assessment, monitoring, and management |
+| ISO/IEC 42001 | AI management systems and organizational governance |
+| EU AI Act | AI risk classification, transparency, accountability, and oversight |
+
+These references support demonstration-level governance workflows and policy modeling. The platform does not provide legal advice, formal regulatory certification, or verified compliance guarantees.
+
+---
+
+## Technology Stack
+
+| Technology | Application |
+|---|---|
+| React 18 | Component-based frontend architecture |
+| Vite 6 | Development server and production bundling |
+| Tailwind CSS 3 | Responsive styling and interface design |
+| Lucide React | Modern interface iconography |
+| JavaScript | Evaluation logic and application interactions |
+| Browser APIs | CSV processing, file handling, and report downloads |
+
+### Architecture Highlights
+- React-based single-page application.
+- Client-side statistical evaluation.
+- Interactive governance dashboards.
+- Dynamic threshold and policy management.
+- Browser-based CSV processing.
+- JSON and CSV report generation.
+- No backend infrastructure required for the current prototype.
 
 ---
 
@@ -89,15 +197,129 @@ The sample policies, gate expressions, and inspector checklists in this dashboar
 
 ```text
 automated-ai-model-governance-intelligence/
-├── index.html                      # Entry HTML with built-in SVG data-URI favicon
-├── package.json                    # Dependencies (React, Vite, Tailwind CSS, Lucide)
-├── postcss.config.js               # PostCSS configuration for Tailwind
-├── tailwind.config.js              # Tailwind theme & font configuration
-├── vite.config.js                  # Vite bundler configuration
-├── README.md                       # Project documentation
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+├── README.md
+│
 ├── sample-data/
-│   └── model_eval_sample.csv       # Sample CSV for testing drift & subgroup parity
+│   └── model_eval_sample.csv
+│
 └── src/
-    ├── App.jsx                     # Main governance dashboard & sandbox application
-    ├── index.css                   # Tailwind imports & custom scrollbar styles
-    └── main.jsx                    # React root entry point
+    ├── App.jsx
+    ├── index.css
+    └── main.jsx
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18 or later
+- npm
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/your-username/automated-ai-model-governance-intelligence.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd automated-ai-model-governance-intelligence
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, typically:
+
+```text
+http://localhost:5173
+```
+
+### Production Build
+
+Generate the optimized production build:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+---
+
+## Current Scope & Roadmap
+
+### Current Implementation
+
+The current version operates entirely within the browser and provides:
+
+- Seeded enterprise AI model and agent assets.
+- Simulated fleet monitoring and telemetry scans.
+- Dynamic health and governance scoring.
+- Interactive drift and fairness threshold configuration.
+- Policy-as-Code simulation.
+- Custom model registration.
+- Client-side CSV statistical evaluation.
+- Regex-based PII and lexical grounding checks.
+- Interactive governance inspection workflows.
+- Simulated human-in-the-loop actions.
+- JSON and CSV evidence exports.
+- Hash-based audit ledger demonstrations.
+
+### Future Enhancements
+
+- **MLOps Integration:** Connect MLflow, Weights & Biases, and Hugging Face model registries.
+- **Live Telemetry:** Integrate inference logs, monitoring pipelines, and real-time webhooks.
+- **Advanced LLM Evaluation:** Introduce semantic grounding, LLM-as-a-judge, and automated red-team evaluation.
+- **Backend Infrastructure:** Implement persistent databases and centralized audit storage.
+- **Enterprise Security:** Add authentication, role-based access control (RBAC), and permission management.
+- **Cryptographic Audit Assurance:** Introduce cryptographically verifiable, tamper-evident audit records.
+- **Automated Governance:** Support production release gates, approval workflows, and model lifecycle management.
+- **Advanced Analytics:** Add predictive model risk forecasting and automated root-cause intelligence.
+
+---
+
+## Important Disclaimer
+
+This project is an interactive AI governance prototype intended for educational, research, demonstration, and enterprise workflow modeling purposes.
+
+The current implementation uses simulated telemetry and browser-side evaluation logic. Its hash-based audit records are demonstrations rather than independently verified immutable storage. Regex and lexical guardrail checks are not substitutes for comprehensive semantic security or fairness assessments.
+
+Framework references do not establish formal compliance or certification.
+
+---
+
+## Author
+
+**Mohamed Riyaz S**
+
+Designed and Developed with a focus on Enterprise AI Governance, Responsible AI, Machine Learning Intelligence, and Decision Automation.
+
+---
+
+*Building transparent, accountable, and trustworthy AI systems through intelligent governance.*
